@@ -19,4 +19,4 @@ Quand RL aura corrigé un défaut, retirer son correctif ; quand il n'en reste a
 
 ## Licence
 
-Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Détail et exceptions : [LICENSING.md](../../LICENSING.md).
+Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Détail et exceptions : [LICENSING.md](../LICENSING.md).

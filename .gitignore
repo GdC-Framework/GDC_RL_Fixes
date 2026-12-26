@@ -1,0 +1,5 @@
+# Workbench resource database, rebuilt on each PC
+*.rdb
+
+# Windows folder settings
+desktop.ini
