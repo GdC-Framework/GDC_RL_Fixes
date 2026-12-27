@@ -1,12 +1,12 @@
 # Changelog
 
-Versions publiées sur le Workshop Bohemia, de la plus récente à la plus ancienne. Le texte de chaque version reprend celui publié sur le Workshop, en anglais : `ADDED`, `FIXED`, `CHANGED`
+Versions published on the Bohemia Workshop, newest first. The text of each version is the one published on the Workshop: `ADDED`, `FIXED`, `CHANGED`, `REMOVED`.
 
-À compléter à chaque publication.
+To be completed at each publication.
 
 ## GDC RL Fixes
 
-[Historique sur le Workshop](https://reforger.armaplatform.com/workshop/67DDBE71BC69D657/changelog)
+[History on the Workshop](https://reforger.armaplatform.com/workshop/67DDBE71BC69D657/changelog)
 
 ### 1.0.2 - 2026-12-11
 
